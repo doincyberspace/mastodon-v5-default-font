@@ -96,7 +96,6 @@ The mechanism targets V5 (verified against the v5.0.x source); V4 and earlier us
 ├── mastodon-v5-default-font.user.js   # The userscript (deliverable)
 ├── README.md                          # 中文文档
 ├── README.en.md                       # English documentation (this file)
-├── mastodon-src/                      # Shallow git clone of the Mastodon v5.0.4 source (dev aid)
 └── mock-test/                         # Test environment
     ├── server.js                      # Mock Mastodon instance (same-origin :8765 / cross-origin :8766)
     ├── cdp-test.js                    # 5-scenario, 31-assertion regression test (headless Chrome + CDP)
