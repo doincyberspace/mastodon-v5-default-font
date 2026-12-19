@@ -96,7 +96,6 @@ Mastodon V5 的主题包与内联样式均不提供字体注入点（源码核�
 ├── mastodon-v5-default-font.user.js   # 油猴脚本（交付物）
 ├── README.md                          # 中文说明（本文件）
 ├── README.en.md                       # English documentation
-├── mastodon-src/                      # git 浅克隆的 Mastodon v5.0.4 源码（开发辅助）
 └── mock-test/                         # 测试环境
     ├── server.js                      # mock Mastodon 实例（同源 :8765 / 跨域 :8766）
     ├── cdp-test.js                    # 5 场景 31 断言回归测试（无头 Chrome + CDP）
