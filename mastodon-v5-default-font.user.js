@@ -1,14 +1,18 @@
 // ==UserScript==
 // @name         Mastodon V5 恢复默认字体
+// @name:en      Mastodon V5 Default Font
 // @namespace    dsh/mastodon-v5-default-font
 // @version      1.0.0
 // @description  屏蔽 Mastodon V5 实例通过「管理后台 → 自定义 CSS」设置的自定义字体，恢复 Mastodon 默认字体（正文 Inter / 标题 Cal Sans UI / 等宽），同时保留实例自定义 CSS 中的其他样式（颜色、布局等）。尊重用户本人的「使用系统字体」偏好。
+// @description:en  Override custom fonts set via "Administration → Custom CSS" on Mastodon v5 instances, restoring the default Mastodon fonts (Inter for body text, Cal Sans UI for headings, and a monospaced font), while preserving other styles (such as colors and layout) defined in the instance's custom CSS. This also respects the user's personal preference to "use system fonts."
 // @author       DeepSeek Harness
 // @license      MIT
 // @match        *://*/*
 // @run-at       document-start
 // @grant        GM_xmlhttpRequest
 // @connect      *
+// @downloadURL https://update.greasyfork.org/scripts/611827/Mastodon%20V5%20%E6%81%A2%E5%A4%8D%E9%BB%98%E8%AE%A4%E5%AD%97%E4%BD%93.user.js
+// @updateURL https://update.greasyfork.org/scripts/611827/Mastodon%20V5%20%E6%81%A2%E5%A4%8D%E9%BB%98%E8%AE%A4%E5%AD%97%E4%BD%93.meta.js
 // ==/UserScript==
 
 /*
