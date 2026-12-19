@@ -5,6 +5,7 @@
 油猴（Tampermonkey / Violentmonkey）脚本：屏蔽 Mastodon V5 实例通过「管理后台 → 外观 → 自定义 CSS」设置的自定义字体，恢复 Mastodon 默认字体（正文 **Inter** / 标题 **Cal Sans UI** / 等宽），同时**保留实例自定义 CSS 中的其他样式**（颜色、布局、圆角等）。
 
 > 在 Greasy Fork 下载：[https://greasyfork.org/scripts/611827](https://greasyfork.org/scripts/611827)
+
 > English documentation: [README.en.md](README.en.md)
 
 ## 目录
