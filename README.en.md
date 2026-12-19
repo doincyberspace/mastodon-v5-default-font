@@ -4,6 +4,8 @@
 
 A userscript for Tampermonkey / Violentmonkey that blocks custom fonts set by a Mastodon V5 instance admin via **Administration → Appearance → Custom CSS**, restoring the Mastodon default fonts (body: **Inter**, headings: **Cal Sans UI**, monospace), while **keeping every other style** in the instance's custom CSS (colors, layout, radii, etc.).
 
+> Download from Greasy Fork: [https://greasyfork.org/scripts/611827](https://greasyfork.org/scripts/611827)
+
 > 中文文档：[README.md](README.md)
 
 ## Table of Contents
